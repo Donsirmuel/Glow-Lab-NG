@@ -67,7 +67,7 @@ export function FaqSection() {
                     aria-expanded={isOpen}
                     aria-controls={panelId}
                     onClick={() => toggleItem(idx)}
-                    className="flex min-h-[56px] w-full cursor-pointer items-center justify-between gap-4 py-4 text-left text-base font-semibold text-[#2B2118] transition-colors hover:text-[#7A4B2E] sm:text-lg"
+                    className="font-sans flex min-h-[56px] w-full cursor-pointer items-center justify-between gap-4 py-4 text-left text-base font-semibold text-[#2B2118] transition-colors hover:text-[#7A4B2E] sm:text-lg"
                   >
                     <span>{item.question}</span>
                     <motion.span

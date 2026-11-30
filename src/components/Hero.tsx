@@ -117,7 +117,7 @@ function renderVesselSvg(index: number, label: string) {
             fontSize="5.2"
             textAnchor="middle"
             fill="#2b2118"
-            style={{ fontFamily: 'Fraunces, serif' }}
+            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
             Glow Lab
           </text>
@@ -127,7 +127,7 @@ function renderVesselSvg(index: number, label: string) {
             fontSize="3.4"
             textAnchor="middle"
             fill="#6b5b4a"
-            style={{ fontFamily: 'Manrope, sans-serif' }}
+            style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
           >
             {label}
           </text>
@@ -159,7 +159,7 @@ function renderVesselSvg(index: number, label: string) {
             fontSize="6.8"
             textAnchor="middle"
             fill="#2b2118"
-            style={{ fontFamily: 'Fraunces, serif' }}
+            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
             Glow Lab
           </text>
@@ -169,7 +169,7 @@ function renderVesselSvg(index: number, label: string) {
             fontSize="3.6"
             textAnchor="middle"
             fill="#6b5b4a"
-            style={{ fontFamily: 'Manrope, sans-serif' }}
+            style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
           >
             {label}
           </text>
@@ -195,7 +195,7 @@ function renderVesselSvg(index: number, label: string) {
             fontSize="6.8"
             textAnchor="middle"
             fill="#f3ebdd"
-            style={{ fontFamily: 'Fraunces, serif' }}
+            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
             Glow Lab
           </text>
@@ -205,7 +205,7 @@ function renderVesselSvg(index: number, label: string) {
             fontSize="3.8"
             textAnchor="middle"
             fill="#f3ebdd"
-            style={{ fontFamily: 'Manrope, sans-serif' }}
+            style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
           >
             {label}
           </text>
@@ -231,7 +231,7 @@ function renderVesselSvg(index: number, label: string) {
             fontSize="5.2"
             textAnchor="middle"
             fill="#2b2118"
-            style={{ fontFamily: 'Fraunces, serif' }}
+            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
             Glow Lab
           </text>
@@ -241,7 +241,7 @@ function renderVesselSvg(index: number, label: string) {
             fontSize="3.4"
             textAnchor="middle"
             fill="#6b5b4a"
-            style={{ fontFamily: 'Manrope, sans-serif' }}
+            style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
           >
             {label}
           </text>
@@ -275,7 +275,7 @@ function renderVesselSvg(index: number, label: string) {
             fontSize="5.2"
             textAnchor="middle"
             fill="#2b2118"
-            style={{ fontFamily: 'Fraunces, serif' }}
+            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
             Glow Lab
           </text>
@@ -285,7 +285,7 @@ function renderVesselSvg(index: number, label: string) {
             fontSize="3.4"
             textAnchor="middle"
             fill="#6b5b4a"
-            style={{ fontFamily: 'Manrope, sans-serif' }}
+            style={{ fontFamily: "'Plus Jakarta Sans', sans-serif" }}
           >
             {label}
           </text>
@@ -986,7 +986,7 @@ export function Hero({ onBookClick, onQuizClick }: HeroProps) {
           animate="visible"
           className="max-w-[640px] lg:max-w-[55%] xl:max-w-[620px]"
         >
-          <h1 className="font-display text-[35px] leading-[1.06] font-semibold tracking-[-0.025em] text-[#2B2118] sm:text-[48px] md:text-[54px] lg:text-[52px] xl:text-[66px]">
+          <h1 className="font-display text-[35px] leading-[1.08] font-semibold tracking-[-0.02em] text-[#2B2118] sm:text-[48px] md:text-[54px] lg:text-[52px] xl:text-[66px]">
             <motion.span variants={HERO_ITEM_VARIANTS} className="block">
               Looking good,
             </motion.span>
